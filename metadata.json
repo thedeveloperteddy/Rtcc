@@ -1,0 +1,6 @@
+{
+  "name": "CastDeck",
+  "description": "Miracast connector, external display app launcher with background task cleanup, and full-screen trackpad and keyboard controller for secondary TV displays.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

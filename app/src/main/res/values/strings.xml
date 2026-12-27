@@ -1,0 +1,75 @@
+<resources>
+    <string name="app_name">CastDeck</string>
+    <string name="accessibility_service_label">CastDeck Trackpad Controller</string>
+    <string name="accessibility_service_description">Allows CastDeck to dispatch taps, drags, scrolling swipes, navigation actions, and text input to a connected external TV or wireless display.</string>
+
+    <!-- Navigation -->
+    <string name="nav_deck">Deck</string>
+    <string name="nav_apps">Apps</string>
+    <string name="nav_trackpad">Trackpad</string>
+
+    <!-- Deck Screen -->
+    <string name="deck_subtitle">Miracast &amp; Secondary Display Controller</string>
+    <string name="status_connected">Display Live</string>
+    <string name="status_standby">Ready to Cast</string>
+    <string name="status_service_active">Active</string>
+    <string name="status_service_needed">Setup Needed</string>
+    <string name="connect_miracast">Connect Miracast</string>
+    <string name="open_cast_settings_desc">Open wireless display &amp; Miracast settings</string>
+    <string name="no_external_title">No External TV Detected</string>
+    <string name="no_external_body">Tap Connect Miracast to mirror or extend to a wireless display, TV, or receiver.</string>
+    <string name="external_display_label">External Display</string>
+    <string name="default_display_label">Phone Screen</string>
+    <string name="permissions_title">Controller Readiness</string>
+    <string name="perm_accessibility_title">Trackpad Accessibility Service</string>
+    <string name="perm_accessibility_desc">Enables remote taps, drags, scrolling, and text entry on the TV display.</string>
+    <string name="perm_overlay_title">Display Overlay Permission</string>
+    <string name="perm_overlay_desc">Required for seamless secondary-screen focus and floating controls.</string>
+    <string name="action_enable">Enable</string>
+    <string name="action_grant">Grant</string>
+    <string name="action_refresh">Refresh</string>
+    <string name="action_open_trackpad">Open Trackpad</string>
+    <string name="action_launch_apps">Launch Apps</string>
+    <string name="memory_card_title">Memory &amp; Task Cleanup</string>
+    <string name="memory_cleanup_button">Clean Background Apps</string>
+    <string name="memory_cleaning">Cleaning…</string>
+    <string name="displays_section_title">Detected Displays</string>
+    <string name="selected_badge">Target</string>
+
+    <!-- Apps Screen -->
+    <string name="apps_search_hint">Search installed apps…</string>
+    <string name="apps_filter_user">User Apps</string>
+    <string name="apps_filter_all">All Apps</string>
+    <string name="apps_clean_before_launch">Clean background tasks before launch</string>
+    <string name="apps_empty_title">No matching apps found</string>
+    <string name="apps_empty_body">Try clearing your search or switching to All Apps.</string>
+    <string name="apps_loading">Loading installed apps…</string>
+    <string name="apps_target_prefix">Launch target:</string>
+
+    <!-- Trackpad Screen -->
+    <string name="trackpad_surface_hint">Slide to move · Tap to click</string>
+    <string name="trackpad_scroll_hint">Slide up or down to scroll display</string>
+    <string name="trackpad_drag_hint">Slide to press, hold, and drag</string>
+    <string name="trackpad_mode_cursor">Cursor</string>
+    <string name="trackpad_mode_scroll">Scroll</string>
+    <string name="trackpad_mode_drag">Drag</string>
+    <string name="trackpad_click">Click</string>
+    <string name="trackpad_hold_drag">Hold</string>
+    <string name="trackpad_scroll_up">Up</string>
+    <string name="trackpad_scroll_down">Down</string>
+    <string name="trackpad_back">Back</string>
+    <string name="trackpad_home">Home</string>
+    <string name="trackpad_keyboard">Type</string>
+    <string name="trackpad_enter">Enter</string>
+    <string name="trackpad_fullscreen_enter">Expand trackpad</string>
+    <string name="trackpad_fullscreen_exit">Exit fullscreen</string>
+    <string name="trackpad_sensitivity">Speed</string>
+    <string name="trackpad_input_hint">Type text for TV input field…</string>
+    <string name="trackpad_send">Send</string>
+    <string name="trackpad_backspace">Backspace</string>
+    <string name="trackpad_clear">Clear</string>
+    <string name="trackpad_service_banner">Enable CastDeck Accessibility Service to dispatch live touches &amp; keys.</string>
+    <string name="cd_refresh_state">Refresh displays and permissions</string>
+    <string name="cd_toggle_keyboard">Toggle keyboard input panel</string>
+    <string name="cd_app_icon">App icon</string>
+</resources>
